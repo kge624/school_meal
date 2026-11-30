@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const key = import.meta.env.KEY;
+const key = import.meta.env.VITE_KEY;
 
 const API = axios.create({
   baseURL: "https://open.neis.go.kr/hub",
